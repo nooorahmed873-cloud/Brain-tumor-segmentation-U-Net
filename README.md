@@ -89,7 +89,3 @@ pip install -r requirements.txt
 ## Author
 
 Nourhan Ahmed
-
-GitHub: https://github.com/nooorahmed873-cloud
-
-LinkedIn: https://www.linkedin.com/in/nourhan-ahmed
